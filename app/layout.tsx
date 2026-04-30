@@ -1,0 +1,41 @@
+import { Open_Sans, Outfit } from 'next/font/google'
+import localFont from 'next/font/local'
+import Nav from './shared/Nav'
+import Footer from './shared/Footer'
+import './globals.css'
+
+const outfit = Outfit({ subsets: ['latin'], variable: '--outfit-font' })
+const openSans = Open_Sans({ subsets: ['latin'], variable: '--open-sans-font' })
+
+const sfPro = localFont({
+  src: [
+    { path: '../public/fonts/SFProDisplay-Light.woff2', weight: '300', style: 'normal' },
+    { path: '../public/fonts/SFProDisplay-Regular.woff2', weight: '400', style: 'normal' },
+    { path: '../public/fonts/SFProDisplay-Medium.woff2', weight: '500', style: 'normal' },
+    { path: '../public/fonts/SFProDisplay-Semibold.woff2', weight: '600', style: 'normal' },
+  ],
+  variable: '--sfpro-font',
+  display: 'swap',
+})
+
+export const metadata = {
+  title: 'Office Picker Prototype',
+  description: 'Throwaway prototype — guided office discovery for candidate onboarding.',
+}
+
+const RootLayout: React.FC<{ children: React.ReactNode }> = ({ children }) => (
+  <html
+    lang="en"
+    className={`${outfit.variable} ${sfPro.variable} ${openSans.variable}`}
+  >
+    <body>
+      <div className="overflow-x-hidden">
+        <Nav />
+        {children}
+        <Footer />
+      </div>
+    </body>
+  </html>
+)
+
+export default RootLayout

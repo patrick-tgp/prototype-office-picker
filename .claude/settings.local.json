@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs ls *)",
+      "Bash(cp /Users/patrick/Develop/gp-webapp/styleguide/design-tokens.css /Users/patrick/Develop/gp-webapp/styleguide/tailwind-theme.css /Users/patrick/Develop/gp-webapp/styleguide/typography.css /Users/patrick/Develop/gp-webapp/styleguide/styleguide-scope.css /Users/patrick/Develop/ps-prototypes/prototype-office-picker/styleguide/)",
+      "Bash(cp /Users/patrick/Develop/gp-webapp/public/fonts/SFProDisplay-Light.woff2 /Users/patrick/Develop/gp-webapp/public/fonts/SFProDisplay-Regular.woff2 /Users/patrick/Develop/gp-webapp/public/fonts/SFProDisplay-Medium.woff2 /Users/patrick/Develop/gp-webapp/public/fonts/SFProDisplay-Semibold.woff2 /Users/patrick/Develop/ps-prototypes/prototype-office-picker/public/fonts/)",
+      "Bash(npm install *)",
+      "Bash(curl -s -o /tmp/proto-home.html -w \"HTTP %{http_code}\\\\n\" http://localhost:3030/)",
+      "Read(//private/tmp/**)"
+    ]
+  }
+}
